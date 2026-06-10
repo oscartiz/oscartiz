@@ -13,6 +13,7 @@ Physics graduate working at the intersection of **machine learning** and **crypt
 | Project | What it is |
 |---|---|
 | [arxiv-reproducer](https://github.com/oscartiz/arxiv-reproducer) | Claude-powered agent that reproduces results from arXiv papers in a Docker sandbox |
+| [wrenchmark](https://github.com/oscartiz/wrenchmark) | A verifiable tool-calling benchmark for local LLMs — deterministic mock world, reference-calibrated harness, zero API cost |
 | [rust-micro-llm](https://github.com/oscartiz/rust-micro-llm) | Llama-3.2-1B running locally on Apple Silicon in ~90 lines of Rust ([candle](https://github.com/huggingface/candle), 4-bit GGUF, Metal) |
 | [hermes-agent](https://github.com/oscartiz/hermes-agent) | Tool-calling agent loop for open Hermes 3 models — local via Ollama or any OpenAI-compatible endpoint |
 | [lead-scoring](https://github.com/oscartiz/lead-scoring) | End-to-end lead-scoring pipeline: leakage-safe features, model comparison, SHAP, scoring API |
